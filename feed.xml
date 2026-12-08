@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LicenseDigest</title>
+    <link>https://licensedigest.com/</link>
+    <description>Florida contractor numbers from LicenseDigest, one post a week.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 08 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <atom:link href="https://licensedigest.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Florida GL x-dates, week of Dec 8, 2026</title>
+      <link>https://licensedigest.com/fl/</link>
+      <description>This week in Florida: 13,106 contractors have a general liability expiration date on file 60 to 150 days out. South Florida 4,117, Southwest Florida 2,564, Tampa Bay 2,368. County by county: https://licensedigest.com/fl/</description>
+      <guid isPermaLink="false">gl-statewide-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Florida new contractors, November 2026</title>
+      <link>https://licensedigest.com/fl/report/2026-11/</link>
+      <description>Florida's new contractors, November 2026: 764 new contractor licenses and 618 new contracting companies. Miami-Dade, Broward and Palm Beach led the counties. The full breakdown by county and trade: https://licensedigest.com/fl/report/2026-11/</description>
+      <guid isPermaLink="false">report-2026-11</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
