@@ -401,6 +401,43 @@ footer .fnav a:hover{text-decoration:underline}
 (function () {
   // The sign-up forms post to the desk Worker, which queues the request; the hourly job emails the free sample (D-212).
   // Sample form v2: the Worker decides who gets the automatic sample; this script never sorts addresses itself.
+  // Sample source: which site sent the visitor, kept from the first page of the visit (sessionStorage, which ends with the tab; no cookies,
+  // and nothing kept longer). `src` is the referring site's hostname, `utm` the ?utm_source= tag; both blank when unknown, never
+  // guessed. A visitor who lands on a county page and asks on the home page keeps the first source.
+  var OWN_SITES = ['licensedigest.com', 'getlicensedigest.com'];
+  var first = { src: '', utm: '' };
+  try {
+    var kept = JSON.parse(sessionStorage.getItem('ld_first') || '{}');
+    if (typeof kept.src === 'string') first.src = kept.src;
+    if (typeof kept.utm === 'string') first.utm = kept.utm;
+  } catch (e) { /* no storage: this page's own source only */ }
+  try {
+    if (!first.src && document.referrer) {
+      var host = new URL(document.referrer).hostname.toLowerCase();
+      var mine = false;
+      for (var o = 0; o < OWN_SITES.length; o++) if (host === OWN_SITES[o] || host.slice(-OWN_SITES[o].length - 1) === '.' + OWN_SITES[o]) mine = true;
+      if (!mine && /^[a-z0-9.-]{1,100}$/.test(host)) first.src = host;
+    }
+    var u = /[?&]utm_source=([^&#]+)/.exec(location.search);
+    if (!first.utm && u) { var tag = decodeURIComponent(u[1]); if (/^[A-Za-z0-9_.-]{1,100}$/.test(tag)) first.utm = tag; }
+  } catch (e) { /* an odd referrer or tag: left blank */ }
+  try { sessionStorage.setItem('ld_first', JSON.stringify(first)); } catch (e) { /* nothing to keep it in */ }
+  // The optional "How did you hear about us?" question, asked only after the sample ask was accepted (never before the
+  // button). Dan approved the words 2026-12-08 (docs/copy_proposals/sample_source_v1.md). false turns it off again.
+  var ASK_HEARD = true;
+  function askHeard(f, sid) {
+    var box = document.createElement('div'), lab = document.createElement('label'), inp = document.createElement('input'), go = document.createElement('button');
+    lab.textContent = 'How did you hear about us? (optional)'; inp.type = 'text'; inp.maxLength = 200; inp.name = 'heard';
+    lab.appendChild(inp); go.type = 'button'; go.textContent = 'Send';
+    go.addEventListener('click', function () {
+      var text = (inp.value || '').trim();
+      if (!text) return;
+      go.disabled = true;
+      fetch(new URL('/signup/heard', f.action).href, { method: 'POST', body: new URLSearchParams({ sid: sid, heard: text }), credentials: 'omit' })
+        .catch(function () {}).then(function () { box.textContent = 'Thanks.'; });
+    });
+    box.className = 'heard'; box.appendChild(lab); box.appendChild(go); f.appendChild(box);
+  }
   var forms = document.querySelectorAll('form.get');
   for (var i = 0; i < forms.length; i++) (function (f) {
     var msg = f.querySelector('.msg'), btn = f.querySelector('button'), email = f.querySelector('input[type=email]');
@@ -416,6 +453,7 @@ footer .fnav a:hover{text-decoration:underline}
       btn.disabled = true;
       var body = new URLSearchParams(new FormData(f));
       var ref = /[?&]ref=([^&#]+)/.exec(location.search); if (ref) body.set('ref', decodeURIComponent(ref[1]));
+      body.set('src', first.src); body.set('utm', first.utm);
       fetch(f.action, { method: 'POST', body: body, credentials: 'omit' }).then(function (r) {
         if (r.status === 422) { show('err', WORK); btn.disabled = false; email.focus(); return; }
         if (!r.ok) throw 0;
@@ -424,6 +462,7 @@ footer .fnav a:hover{text-decoration:underline}
             ? 'Thanks. We got your request and will answer at ' + addr + '. If you use Gmail and don\u2019t see it, check the Promotions tab.'
             : 'Thanks. Your sample is on its way to ' + addr + '. It usually comes within a few hours. If you use Gmail and don\u2019t see it, check the Promotions tab.');
           f.querySelector('.row').hidden = true;
+          if (ASK_HEARD && j && j.sid) askHeard(f, j.sid);
         });
       }).catch(function () {
         show('err', "That didn't go through. Email support@licensedigest.com with your area, and I'll send your sample.");
