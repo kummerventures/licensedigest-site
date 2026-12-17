@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- search-console: paste Google's verification tag (<meta name="google-site-verification" ...>) on the line below; the weekly build never changes it (D-259) -->
 <!-- /search-console -->
-<title>Florida contractor GL x-dates and insurance leads, every Tuesday | LicenseDigest</title>
-<meta name="description" content="GL x-dates for Florida contractors, every Tuesday: the contractors in your area whose general liability expires 60 to 150 days out, with an email address and a phone number screened against Florida's Do Not Call list. Free 10-row sample, no card.">
-<meta property="og:title" content="Florida contractor GL x-dates and insurance leads, every Tuesday | LicenseDigest">
-<meta property="og:description" content="GL x-dates: Florida contractors whose general liability expiration date on file is 60 to 150 days out, by area, for insurance agencies.">
+<title>Florida contractor GL x-dates and insurance leads | LicenseDigest</title>
+<meta name="description" content="GL x-dates for Florida contractors: the contractors in your county whose general liability expires in the next three months we cover, with an email address and a phone number screened against Florida's Do Not Call list. Free 10-row sample, no card.">
+<meta property="og:title" content="Florida contractor GL x-dates and insurance leads | LicenseDigest">
+<meta property="og:description" content="GL x-dates for Florida contractors: the contractors in your county whose general liability expires in the next three months we cover, with an email address and a phone number screened against Florida's Do Not Call list. Free 10-row sample, no card.">
 <meta property="og:image" content="https://licensedigest.com/media/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -166,89 +166,59 @@ html:not(.js) .swipe,.js #row.over .swipe{display:block}
 :root[data-theme="dark"] .sheetwrap::after{background:linear-gradient(to right,rgba(18,22,28,0),var(--page))}
 .honest{font-size:15.5px;color:var(--text);margin:16px 0 0;padding-left:14px;border-left:3px solid var(--stamp)}
 
-/* coverage and buying: pick your area on the ledger, then how you want it */
+/* seats: what a seat is, then find your county and ask for it */
 .step{display:flex;gap:12px;align-items:baseline;margin:0 0 12px;font-weight:700;color:var(--ink);font-size:18px;line-height:1.35;max-width:none}
 #pick{scroll-margin-top:16px}
 .step .k{flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border:2px solid var(--ink);font-size:15px;font-stretch:85%;font-weight:800;transform:translateY(-1px)}
-.covline{font-size:15.5px;color:var(--text);max-width:64ch}
-@media (min-width:980px){
-  #coverage{display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);column-gap:64px;align-items:start}
-  #coverage .step{grid-column:1;grid-row:1}#coverage .cov{grid-column:1;grid-row:2}
-  #coverage .covline{grid-column:2;grid-row:2;margin-top:2px;padding-left:16px;border-left:1px solid var(--line);color:var(--muted)}
+.covline{font-size:15.5px;color:var(--muted);max-width:64ch;margin:0 0 20px}
+.seatbox{background:var(--band);border:1px solid var(--line);border-top:3px solid var(--ink);padding:20px;margin:0 0 32px;max-width:760px}
+.seatbox h3{margin:0 0 8px}
+.seatbox p{font-size:16px;margin:0 0 10px;max-width:62ch}
+.seatbox p:last-child{margin:0}
+.addr{font-size:14.5px;color:var(--muted);margin:0 0 16px;max-width:64ch}
+.seats{margin:0 0 16px;max-width:760px}
+.seats table{width:100%;border-collapse:collapse;font-size:16px}
+.seats thead th{font-size:13.5px;font-weight:600;line-height:1.25;color:var(--muted);text-align:left;vertical-align:bottom;padding:0 12px 8px;border-bottom:2px solid var(--ink)}
+.seats th.n,.seats td.n{text-align:right}
+.seats tbody th{font-weight:700;color:var(--ink);text-align:left}
+.seats tbody th,.seats tbody td{padding:7px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.seats td.n{white-space:nowrap;color:var(--ink)}
+.seats td.ask{text-align:right}
+.seats .btn2{padding:6px 14px;font-size:14.5px;border-width:1.5px;white-space:nowrap}
+.seats tbody tr:hover{background:var(--band)}
+.seats tr.closed th,.seats tr.closed td.n{color:var(--muted)}
+.seats tr.closed th{font-weight:600}
+.seats tr.closed td.ask{text-align:left;font-size:13.5px;line-height:1.4;color:var(--muted)}
+.seats tr.closed td.ask p{margin:0 0 4px;max-width:34ch}
+.seats tr.closed td.ask a{font-weight:600;color:var(--teal-dark)}
+.buy p.more{font-size:15.5px;margin:0 0 8px;max-width:64ch}
+.buy p.more a{display:block;font-weight:700;padding:6px 0;color:var(--teal-dark)}
+.buy p.more+p.step{margin-top:24px}
+@media (max-width:600px){
+  .seatbox{padding:16px}
+  .seats table,.seats tbody{display:block}
+  .seats thead{display:block}
+  .seats tr{display:grid;grid-template-columns:minmax(0,1fr) 52px 50px 100px;column-gap:6px;align-items:center}
+  .seats thead tr{align-items:end;padding:0 0 6px;border-bottom:2px solid var(--ink)}
+  .seats thead th{padding:0;border:0;font-size:11.5px;overflow-wrap:normal;word-break:normal}
+  .seats thead th:last-child{display:block}
+  .seats thead th:nth-child(2){margin-left:-16px}
+  .seats tr.closed td.ask a{display:inline-block;padding:8px 0}
+  .seats tbody tr{padding:7px 0;border-bottom:1px solid var(--line)}
+  .seats tbody tr:hover{background:none}
+  .seats tbody th,.seats tbody td{padding:0;border:0}
+  .seats tbody th{font-size:15px;line-height:1.2;overflow-wrap:normal;word-break:normal;hyphens:none}
+  .seats tbody td.n{font-size:15px}
+  .seats td.ask{text-align:right}
+  .seats td.ask>.btn2{display:block;width:100%;padding:7px 4px;font-size:12.5px;line-height:1.15;white-space:normal;text-align:center}
+  .seats tr.closed td.ask{grid-column:1/-1;margin-top:4px;text-align:left}
+  .seats tr.closed td.ask p{max-width:none}
 }
-.cov{margin:0 0 32px;max-width:640px}
-.ledger{border:0;margin:0;padding:0;min-width:0}
-.ledger .lh{display:flex;justify-content:space-between;font-size:13.5px;font-weight:600;color:var(--muted);padding:0 12px 6px 48px;border-bottom:2px solid var(--ink)}
-.li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;align-items:center;column-gap:16px;min-height:56px;padding:8px 12px;border-bottom:1px solid var(--line);cursor:pointer;position:relative}
-.li:hover{background:var(--band)}
-.li input{appearance:none;-webkit-appearance:none;margin:0;width:22px;height:22px;border:2px solid var(--ink);border-radius:50%;background:var(--page);display:grid;place-content:center;cursor:pointer}
-.li input:checked{border-color:var(--teal)}
-.li input:checked::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--teal)}
-.li .nm{font-weight:600;color:var(--ink);font-size:17px;line-height:1.25}
-.li .ct{font-stretch:80%;font-weight:800;font-size:28px;line-height:1;color:var(--ink);text-align:right}
-.li .ct.small{font-stretch:100%;font-weight:500;font-size:14.5px;color:var(--muted);line-height:1.3;max-width:15ch}
-.li.all{border-top:2px solid var(--ink);margin-top:-1px}
-.li input:checked~.nm{color:var(--teal-dark);font-weight:800}
-.li:has(input:checked){background:var(--teal-soft);box-shadow:inset 3px 0 0 var(--teal)}
-.counties{border-bottom:1px solid var(--line);padding:12px 12px 16px 52px;background:var(--teal-soft)}
-.counties p{font-size:14.5px;margin:0 0 8px;color:var(--text)}
-.counties ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
-.counties li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15.5px}
-.counties li span:first-child{color:var(--ink);font-weight:600}
-.counties b{font-weight:700;color:var(--ink)}
-@media (min-width:600px){.counties ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:380px){.counties{padding-left:12px}.li{column-gap:12px;padding:8px 8px}.li .ct{font-size:26px}}
-
-.picked{display:flex;gap:6px;align-items:baseline;font-size:15.5px;color:var(--muted);margin:0 0 12px;max-width:none}
-.picked b{color:var(--ink);font-weight:800}
-.choices{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
-@media (min-width:720px){.choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
-.choice{display:flex;flex-direction:column;border:1px solid var(--line);border-top:3px solid var(--ink);padding:20px;background:var(--page)}
-.choice h3{margin:0 0 4px}
-.choice .amt{font-stretch:80%;font-weight:800;color:var(--ink);font-size:44px;line-height:1.05;margin:4px 0 4px}
-.choice .amt small{font-stretch:100%;font-size:15px;font-weight:500;color:var(--muted)}
-.choice .bill{font-size:15.5px;color:var(--ink);font-weight:600;margin:0 0 12px}
-.choice .what{font-size:15.5px;margin:0 0 20px;color:var(--text)}
-.choice .buttons{margin-top:auto;display:grid;gap:8px}
-.choice .buttons a{min-height:48px}
-.same{font-size:15px;color:var(--muted);margin:12px 0 0;max-width:none}
-
-/* which area is picked: the HTML ships South Florida picked; :has() follows the radio with or without JavaScript,
-   and the script sets data-pick for browsers without :has() */
-.buy [data-for]{display:none}
-.buy [data-for~="south"]{display:block}
-@supports selector(:has(*)){
-  .buy [data-for~="south"]{display:none}
-  .buy:has(#a-county:checked) [data-for~="county"],.buy:has(#a-south:checked) [data-for~="south"],
-  .buy:has(#a-northeast:checked) [data-for~="northeast"],.buy:has(#a-central:checked) [data-for~="central"],
-  .buy:has(#a-tampa_bay:checked) [data-for~="tampa_bay"],.buy:has(#a-southwest:checked) [data-for~="southwest"],
-  .buy:has(#a-statewide:checked) [data-for~="statewide"]{display:block}
-}
-.buy[data-pick] [data-for]{display:none}
-.buy[data-pick="county"] [data-for~="county"],.buy[data-pick="south"] [data-for~="south"],
-.buy[data-pick="northeast"] [data-for~="northeast"],.buy[data-pick="central"] [data-for~="central"],
-.buy[data-pick="tampa_bay"] [data-for~="tampa_bay"],.buy[data-pick="southwest"] [data-for~="southwest"],
-.buy[data-pick="statewide"] [data-for~="statewide"]{display:block}
-/* no JavaScript and no :has(): ticking can't change what shows, so every area's prices and buy links are listed,
-   each under its area's name, and the radio marks are hidden */
-@supports not selector(:has(*)){
-  html:not(.js) .buy [data-for]{display:block}
-  html:not(.js) .buy .picked{display:none}
-  html:not(.js) .li input{visibility:hidden}
-  html:not(.js) .li{cursor:default}
-  html:not(.js) .li:hover{background:none}
-  html:not(.js) .li input:checked~.nm{color:var(--ink);font-weight:600}
-  html:not(.js) .choice .amt,html:not(.js) .choice .bill{margin-top:12px}
-  html:not(.js) .choice .amt::before,html:not(.js) .choice .bill::before,html:not(.js) .choice .buttons a::before{display:block;font-stretch:100%;font-size:14px;font-weight:700;color:var(--muted)}
-  html:not(.js) .choice .buttons a::before{color:inherit;font-weight:500}
-  html:not(.js) .choice [data-for="county"]::before{content:"One county"}
-  html:not(.js) .choice [data-for="south northeast central tampa_bay southwest"]::before{content:"One region"}
-  html:not(.js) .choice [data-for="south"]::before{content:"South Florida"}
-  html:not(.js) .choice [data-for="northeast"]::before{content:"Northeast Florida"}
-  html:not(.js) .choice [data-for="central"]::before{content:"Central Florida"}
-  html:not(.js) .choice [data-for="tampa_bay"]::before{content:"Tampa Bay"}
-  html:not(.js) .choice [data-for="southwest"]::before{content:"Southwest Florida"}
-  html:not(.js) .choice [data-for="statewide"]::before{content:"All of Florida"}
+@media (max-width:359px){
+  .seats tr{grid-template-columns:minmax(0,1fr) 52px 50px}
+  .seats thead th:last-child{display:none}
+  .seats td.ask{grid-column:1/-1;margin-top:6px;text-align:left}
+  .seats td.ask>.btn2{white-space:nowrap;padding:11px 12px;font-size:14px}
 }
 
 /* custom files: the third way to buy */
@@ -316,7 +286,7 @@ footer .fnav a:hover{text-decoration:underline}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LicenseDigest">
 <link rel="alternate" type="application/rss+xml" title="LicenseDigest" href="/feed.xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://licensedigest.com/#org","name":"LicenseDigest","url":"https://licensedigest.com/","legalName":"Kummer Ventures LLC","email":"support@licensedigest.com","address":{"@type":"PostalAddress","streetAddress":"5366 Central Florida Pkwy #158","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32821","addressCountry":"US"},"logo":"https://licensedigest.com/media/logo-square-512.png","sameAs":["https://www.linkedin.com/company/licensedigest","https://www.crunchbase.com/organization/licensedigest"]},{"@type":"WebSite","@id":"https://licensedigest.com/#site","url":"https://licensedigest.com/","name":"LicenseDigest","publisher":{"@id":"https://licensedigest.com/#org"},"description":"GL x-dates for Florida contractors, every Tuesday: the contractors in your area whose general liability expires 60 to 150 days out, with an email address and a phone number screened against Florida's Do Not Call list. Free 10-row sample, no card."},{"@type":"FAQPage","@id":"https://licensedigest.com/#faq","mainEntity":[{"@type":"Question","name":"Is this an x-date list?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each row is a contractor's general liability expiration date (the x-date) on file with a Florida county or city, with a phone number and email for most."}},{"@type":"Question","name":"Where does the data come from?","acceptedAnswer":{"@type":"Answer","text":"From county and city contractor-registration records: the certificates of general liability insurance contractors keep on file there, and the dates they expire. Emails and phone numbers come from the state's licensing records (DBPR), the counties and the cities. Nothing is scraped from people-search sites or social media."}},{"@type":"Question","name":"Can I get the carrier and the policy number?","acceptedAnswer":{"@type":"Answer","text":"For some contractors, yes. Most lists show only the expiration date, but where a county or city keeps each contractor's certificate of insurance, I can put together a separate file with the insurance carrier, the policy number and the expiration date. It covers a few counties and cities so far, so email me and I'll tell you what I have for your area. The workers' comp dates come from the state's policy records."}},{"@type":"Question","name":"Is it OK to email and call these contractors?","acceptedAnswer":{"@type":"Answer","text":"How you use the list is up to you, including following the federal CAN-SPAM rules for business email and, for calls, Florida and federal telemarketing rules: calling hours, saying who you are, and no autodialed or prerecorded calls to cell phones without consent. Phone numbers are screened against Florida's Do Not Call list, not the National Do Not Call Registry, so check that before you call. We're not lawyers, so if you're unsure, ask yours."}},{"@type":"Question","name":"Do I need an account or a password?","acceptedAnswer":{"@type":"Answer","text":"No. The list comes by email every Tuesday, as a spreadsheet and a CSV."}},{"@type":"Question","name":"Can't I get this from the counties myself?","acceptedAnswer":{"@type":"Answer","text":"Some of it. Each county keeps its own records: a few let you search them online, and others send them only on a public records request. We collect them, match each contractor to an email and a phone number from the state's licensing records or the county, screen the phones against Florida's Do Not Call list, and sort it all by area every Tuesday. If you'd rather do that yourself, you should."}},{"@type":"Question","name":"How do I change my area or cancel?","acceptedAnswer":{"@type":"Answer","text":"Plans renew automatically at the end of each period until you cancel. A one-time file or a custom invoice doesn't renew unless we've agreed that with you first. Cancel anytime in your billing portal, or email support@licensedigest.com. Cancellation takes effect at the end of the period you've paid for and isn't pro-rated. To change your area, reply to any LicenseDigest email or write to support@licensedigest.com, and a person confirms the new total before anything changes."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://licensedigest.com/#org","name":"LicenseDigest","url":"https://licensedigest.com/","legalName":"Kummer Ventures LLC","email":"support@licensedigest.com","address":{"@type":"PostalAddress","streetAddress":"5366 Central Florida Pkwy #158","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32821","addressCountry":"US"},"logo":"https://licensedigest.com/media/logo-square-512.png","sameAs":["https://www.linkedin.com/company/licensedigest","https://www.crunchbase.com/organization/licensedigest"]},{"@type":"WebSite","@id":"https://licensedigest.com/#site","url":"https://licensedigest.com/","name":"LicenseDigest","publisher":{"@id":"https://licensedigest.com/#org"},"description":"GL x-dates for Florida contractors: the contractors in your county whose general liability expires in the next three months we cover, with an email address and a phone number screened against Florida's Do Not Call list. Free 10-row sample, no card."},{"@type":"FAQPage","@id":"https://licensedigest.com/#faq","mainEntity":[{"@type":"Question","name":"Is this an x-date list?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each row is a contractor's general liability expiration date (the x-date) on file with a Florida county or city, with a phone number and email for most."}},{"@type":"Question","name":"Where does the data come from?","acceptedAnswer":{"@type":"Answer","text":"From county and city contractor-registration records: the certificates of general liability insurance contractors keep on file there, and the dates they expire. Emails and phone numbers come from the state's licensing records (DBPR), the counties and the cities. Nothing is scraped from people-search sites or social media."}},{"@type":"Question","name":"Can I get the carrier and the policy number?","acceptedAnswer":{"@type":"Answer","text":"For some contractors, yes. Most lists show only the expiration date, but where a county or city keeps each contractor's certificate of insurance, I can put together a separate file with the insurance carrier, the policy number and the expiration date. It covers a few counties and cities so far, so email me and I'll tell you what I have for your area. The workers' comp dates come from the state's policy records."}},{"@type":"Question","name":"Is it OK to email and call these contractors?","acceptedAnswer":{"@type":"Answer","text":"How you use the list is up to you, including following the federal CAN-SPAM rules for business email and, for calls, Florida and federal telemarketing rules: calling hours, saying who you are, and no autodialed or prerecorded calls to cell phones without consent. Phone numbers are screened against Florida's Do Not Call list, not the National Do Not Call Registry, so check that before you call. We're not lawyers, so if you're unsure, ask yours."}},{"@type":"Question","name":"Do I need an account or a password?","acceptedAnswer":{"@type":"Answer","text":"No. The list comes by email, as a spreadsheet and a CSV: the full list when you start, then an updated file on the 1st of each month."}},{"@type":"Question","name":"What is a seat?","acceptedAnswer":{"@type":"Answer","text":"A seat is one agency's reserved place on a county's list. It covers three months of GL x-dates, and each county's list is sold to no more than 3 agencies at a time."}},{"@type":"Question","name":"What does a seat cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on the size of the county. A seat is $197, $297, $397 or $497 every three months, and the county table on this page shows each county's price. If you'd like a seat, send me a note about your county and I'll reply with the details."}},{"@type":"Question","name":"Can't I get this from the counties myself?","acceptedAnswer":{"@type":"Answer","text":"Some of it. Each county keeps its own records: a few let you search them online, and others send them only on a public records request. We collect them, match each contractor to an email and a phone number from the state's licensing records or the county, screen the phones against Florida's Do Not Call list, and sort it all by county, so it's ready for you to start calling."}},{"@type":"Question","name":"How do I cancel, or add another county?","acceptedAnswer":{"@type":"Answer","text":"A seat renews automatically every three months until you cancel. You'll get a reminder before each renewal with the date to let me know by. To cancel, reply to any LicenseDigest email or write to support@licensedigest.com. Cancellation takes effect at the end of the period you've paid for and isn't pro-rated, and you keep everything you've paid for. To add another county, reply or write the same way and I'll send you a quote."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -330,7 +300,7 @@ footer .fnav a:hover{text-decoration:underline}
   <div class="hero">
     <p class="for">For Florida insurance agencies that write contractors</p>
     <h1>Florida contractor x-dates, early enough to quote.</h1>
-    <p class="xd">Every contractor on the list has a general liability policy expiring 60 to 150 days out. One-time file, or a fresh one every Tuesday.</p>
+    <p class="xd">Every contractor on the list has a general liability policy expiring in the three months your seat covers. Look up your county below to see how many contractors are coming up for renewal.</p>
     <div class="sample" id="get">
       <h2 id="get-h">Get a free sample</h2>
       <p class="line">10 contractors from your area whose GL x-date on file is 60 to 90 days away.</p>
@@ -353,10 +323,10 @@ footer .fnav a:hover{text-decoration:underline}
         <p class="aside">Free, no card. It comes by email.</p>
         <p class="msg" role="status" hidden></p>
       </form>
-      <p class="more"><a href="#pick">See the plans</a></p>
+      <p class="more"><a href="#pick">See the seats and prices</a></p>
     </div>
     <div class="more-hero">
-      <p class="lede">Many Florida counties and cities require contractors who register with them to keep a certificate of general liability insurance on file, with the date it expires. We collect those dates from their records. Every Tuesday you get the contractors in your area whose GL x-date on file is 60 to 150 days out.</p>
+      <p class="lede">Many Florida counties and cities require contractors who register with them to keep a certificate of general liability insurance on file, with the date it expires. We collect those dates from their records. When you start, you get the full list for your county, then an updated file on the 1st of each month.</p>
       <ul class="facts">
         <li>With an email address and a phone number where we have them</li>
         <li>Phones screened against Florida's Do Not Call list</li>
@@ -396,107 +366,54 @@ footer .fnav a:hover{text-decoration:underline}
     <h2 id="plans-h">Where we have GL x-dates</h2>
     <div id="coverage">
     <!-- gl-coverage -->
-    <p class="covline">Contractors with a GL x-date on file 60 to 150 days out, by area. Counts as of <span data-cov="asof">December 15, 2026</span>. They come from county and city records, so some areas are deeper than others, and we add more as they send their records.</p>
-    <p class="step" id="pick"><span class="k" aria-hidden="true">1</span><span>Pick your area: one county, a region, or all of Florida.</span></p>
-    <div class="cov" data-asof="2026-12-15">
-      <fieldset class="ledger">
-        <legend class="sr">Your area</legend>
-        <div class="lh" aria-hidden="true"><span>Area</span><span>60 to 150 days out</span></div>
-        <label class="li"><input type="radio" name="area" value="county" id="a-county"><span class="nm">One county</span><span class="ct small">Pick your county at checkout.</span></label>
-        <div class="counties" data-for="county">
-          <!-- gl-counties -->
-          <ul>
-            <li><span>Alachua</span><b data-cov="county:Alachua">122</b></li>
-            <li><span>Brevard</span><b data-cov="county:Brevard">203</b></li>
-            <li><span>Broward</span><b data-cov="county:Broward">1,224</b></li>
-            <li><span>Charlotte</span><b data-cov="county:Charlotte">211</b></li>
-            <li><span>Citrus</span><b data-cov="county:Citrus">75</b></li>
-            <li><span>Clay</span><b data-cov="county:Clay">87</b></li>
-            <li><span>Collier</span><b data-cov="county:Collier">370</b></li>
-            <li><span>Columbia</span><b data-cov="county:Columbia">48</b></li>
-            <li><span>Duval</span><b data-cov="county:Duval">414</b></li>
-            <li><span>Flagler</span><b data-cov="county:Flagler">114</b></li>
-            <li><span>Hernando</span><b data-cov="county:Hernando">110</b></li>
-            <li><span>Hillsborough</span><b data-cov="county:Hillsborough">749</b></li>
-            <li><span>Indian River</span><b data-cov="county:Indian River">153</b></li>
-            <li><span>Lake</span><b data-cov="county:Lake">141</b></li>
-            <li><span>Lee</span><b data-cov="county:Lee">998</b></li>
-            <li><span>Leon</span><b data-cov="county:Leon">133</b></li>
-            <li><span>Manatee</span><b data-cov="county:Manatee">285</b></li>
-            <li><span>Marion</span><b data-cov="county:Marion">209</b></li>
-            <li><span>Martin</span><b data-cov="county:Martin">198</b></li>
-            <li><span>Miami-Dade</span><b data-cov="county:Miami-Dade">1,128</b></li>
-            <li><span>Monroe</span><b data-cov="county:Monroe">69</b></li>
-            <li><span>Nassau</span><b data-cov="county:Nassau">57</b></li>
-            <li><span>Orange</span><b data-cov="county:Orange">486</b></li>
-            <li><span>Osceola</span><b data-cov="county:Osceola">184</b></li>
-            <li><span>Palm Beach</span><b data-cov="county:Palm Beach">1,030</b></li>
-            <li><span>Pasco</span><b data-cov="county:Pasco">333</b></li>
-            <li><span>Pinellas</span><b data-cov="county:Pinellas">823</b></li>
-            <li><span>Polk</span><b data-cov="county:Polk">174</b></li>
-            <li><span>Sarasota</span><b data-cov="county:Sarasota">522</b></li>
-            <li><span>Seminole</span><b data-cov="county:Seminole">202</b></li>
-            <li><span>St. Johns</span><b data-cov="county:St. Johns">180</b></li>
-            <li><span>St. Lucie</span><b data-cov="county:St. Lucie">241</b></li>
-            <li><span>Volusia</span><b data-cov="county:Volusia">399</b></li>
-          </ul>
-          <!-- /gl-counties -->
-        </div>
-        <label class="li"><input type="radio" name="area" value="south" id="a-south" checked><span class="nm">South Florida</span><span class="ct" data-cov="South Florida">4,068</span></label>
-        <label class="li"><input type="radio" name="area" value="northeast" id="a-northeast"><span class="nm">Northeast Florida</span><span class="ct" data-cov="Northeast Florida">1,029</span></label>
-        <label class="li"><input type="radio" name="area" value="central" id="a-central"><span class="nm">Central Florida</span><span class="ct" data-cov="Central Florida">1,943</span></label>
-        <label class="li"><input type="radio" name="area" value="tampa_bay" id="a-tampa_bay"><span class="nm">Tampa Bay</span><span class="ct" data-cov="Tampa Bay">2,387</span></label>
-        <label class="li"><input type="radio" name="area" value="southwest" id="a-southwest"><span class="nm">Southwest Florida</span><span class="ct" data-cov="Southwest Florida">2,524</span></label>
-        <label class="li all"><input type="radio" name="area" value="statewide" id="a-statewide"><span class="nm">All of Florida</span><span class="ct" data-cov="Statewide">12,988</span></label>
-      </fieldset>
-    </div>
+    <div class="seatbox"><h3>What a seat is</h3><p>A seat is one agency&#x27;s reserved place on a county&#x27;s list. Each county&#x27;s list is sold to no more than 3 agencies at a time.</p><p>A seat covers three months of GL x-dates. You get the full list when you start, then an updated file on the 1st of each month.</p><p>A seat renews every three months until you cancel, and each renewal brings the next three months of x-dates. If you&#x27;d like to start with just the first three months, that&#x27;s fine. You can stop before any renewal, and you keep everything you&#x27;ve paid for. You&#x27;ll get a reminder before each renewal with the date to let me know by.</p></div>
+    <p class="covline">Contractors with a GL x-date in February to April, by county. Counts as of <span data-cov="asof">December 17, 2026</span>. They come from county and city records, so some counties are deeper than others, and we add more as they send their records.</p>
+    <p class="step" id="pick"><span class="k" aria-hidden="true">1</span><span>Find your county.</span></p>
+    <p class="addr">If the button doesn&#x27;t open your email, write to <a href="mailto:dan@licensedigest.com">dan@licensedigest.com</a> and tell me the county.</p>
+    <div class="seats" data-asof="2026-12-17" data-block="2027-02" data-seats="a5a265a51796"><table>
+    <thead><tr><th scope="col">County</th><th scope="col" class="n">GL x-dates in February to April</th><th scope="col" class="n">A seat, every three months</th><th scope="col"></th></tr></thead>
+    <tbody>
+    <tr><th scope="row">Alachua</th><td class="n">118</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Alachua%20County&amp;body=I%27d%20like%20a%20seat%20in%20Alachua%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Alachua County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Brevard</th><td class="n">209</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Brevard%20County&amp;body=I%27d%20like%20a%20seat%20in%20Brevard%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Brevard County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Broward</th><td class="n">1,232</td><td class="n">$497</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Broward%20County&amp;body=I%27d%20like%20a%20seat%20in%20Broward%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Broward County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Charlotte</th><td class="n">224</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Charlotte%20County&amp;body=I%27d%20like%20a%20seat%20in%20Charlotte%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Charlotte County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Citrus</th><td class="n">77</td><td class="n">$197</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Citrus%20County&amp;body=I%27d%20like%20a%20seat%20in%20Citrus%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Citrus County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Clay</th><td class="n">88</td><td class="n">$197</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Clay%20County&amp;body=I%27d%20like%20a%20seat%20in%20Clay%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Clay County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Collier</th><td class="n">374</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Collier%20County&amp;body=I%27d%20like%20a%20seat%20in%20Collier%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Collier County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Columbia</th><td class="n">53</td><td class="n">$197</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Columbia%20County&amp;body=I%27d%20like%20a%20seat%20in%20Columbia%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Columbia County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Duval</th><td class="n">394</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Duval%20County&amp;body=I%27d%20like%20a%20seat%20in%20Duval%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Duval County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Flagler</th><td class="n">114</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Flagler%20County&amp;body=I%27d%20like%20a%20seat%20in%20Flagler%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Flagler County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Hernando</th><td class="n">104</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Hernando%20County&amp;body=I%27d%20like%20a%20seat%20in%20Hernando%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Hernando County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Hillsborough</th><td class="n">739</td><td class="n">$397</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Hillsborough%20County&amp;body=I%27d%20like%20a%20seat%20in%20Hillsborough%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Hillsborough County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Indian River</th><td class="n">139</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Indian%20River%20County&amp;body=I%27d%20like%20a%20seat%20in%20Indian%20River%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Indian River County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Lake</th><td class="n">139</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Lake%20County&amp;body=I%27d%20like%20a%20seat%20in%20Lake%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Lake County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Lee</th><td class="n">1,002</td><td class="n">$497</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Lee%20County&amp;body=I%27d%20like%20a%20seat%20in%20Lee%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Lee County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Leon</th><td class="n">134</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Leon%20County&amp;body=I%27d%20like%20a%20seat%20in%20Leon%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Leon County">Ask for this county</a></td></tr>
+    <tr class="closed"><th scope="row">Manatee</th><td class="n">280</td><td class="n">$297</td><td class="ask"><p>No seat is open in Manatee County for February to April dates right now. Ask me and I&#x27;ll tell you where it stands.</p><a href="mailto:dan@licensedigest.com?subject=Ask%20about%20Manatee%20County&amp;body=I%27d%20like%20to%20know%20when%20a%20seat%20opens%20in%20Manatee%20County.%0A%0AMy%20agency%3A%0A">Ask me about this county</a></td></tr>
+    <tr><th scope="row">Marion</th><td class="n">207</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Marion%20County&amp;body=I%27d%20like%20a%20seat%20in%20Marion%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Marion County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Martin</th><td class="n">190</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Martin%20County&amp;body=I%27d%20like%20a%20seat%20in%20Martin%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Martin County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Miami-Dade</th><td class="n">1,124</td><td class="n">$497</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Miami-Dade%20County&amp;body=I%27d%20like%20a%20seat%20in%20Miami-Dade%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Miami-Dade County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Monroe</th><td class="n">62</td><td class="n">$197</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Monroe%20County&amp;body=I%27d%20like%20a%20seat%20in%20Monroe%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Monroe County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Nassau</th><td class="n">58</td><td class="n">$197</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Nassau%20County&amp;body=I%27d%20like%20a%20seat%20in%20Nassau%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Nassau County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Orange</th><td class="n">483</td><td class="n">$397</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Orange%20County&amp;body=I%27d%20like%20a%20seat%20in%20Orange%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Orange County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Osceola</th><td class="n">171</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Osceola%20County&amp;body=I%27d%20like%20a%20seat%20in%20Osceola%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Osceola County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Palm Beach</th><td class="n">1,030</td><td class="n">$497</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Palm%20Beach%20County&amp;body=I%27d%20like%20a%20seat%20in%20Palm%20Beach%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Palm Beach County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Pasco</th><td class="n">325</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Pasco%20County&amp;body=I%27d%20like%20a%20seat%20in%20Pasco%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Pasco County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Pinellas</th><td class="n">807</td><td class="n">$397</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Pinellas%20County&amp;body=I%27d%20like%20a%20seat%20in%20Pinellas%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Pinellas County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Polk</th><td class="n">168</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Polk%20County&amp;body=I%27d%20like%20a%20seat%20in%20Polk%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Polk County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Sarasota</th><td class="n">521</td><td class="n">$397</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Sarasota%20County&amp;body=I%27d%20like%20a%20seat%20in%20Sarasota%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Sarasota County">Ask for this county</a></td></tr>
+    <tr><th scope="row">Seminole</th><td class="n">190</td><td class="n">$297</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Seminole%20County&amp;body=I%27d%20like%20a%20seat%20in%20Seminole%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Seminole County">Ask for this county</a></td></tr>
+    <tr class="closed"><th scope="row">St. Johns</th><td class="n">176</td><td class="n">$297</td><td class="ask"><p>No seat is open in St. Johns County for February to April dates right now. Ask me and I&#x27;ll tell you where it stands.</p><a href="mailto:dan@licensedigest.com?subject=Ask%20about%20St.%20Johns%20County&amp;body=I%27d%20like%20to%20know%20when%20a%20seat%20opens%20in%20St.%20Johns%20County.%0A%0AMy%20agency%3A%0A">Ask me about this county</a></td></tr>
+    <tr class="closed"><th scope="row">St. Lucie</th><td class="n">242</td><td class="n">$297</td><td class="ask"><p>No seat is open in St. Lucie County for February to April dates right now. Ask me and I&#x27;ll tell you where it stands.</p><a href="mailto:dan@licensedigest.com?subject=Ask%20about%20St.%20Lucie%20County&amp;body=I%27d%20like%20to%20know%20when%20a%20seat%20opens%20in%20St.%20Lucie%20County.%0A%0AMy%20agency%3A%0A">Ask me about this county</a></td></tr>
+    <tr><th scope="row">Volusia</th><td class="n">399</td><td class="n">$397</td><td class="ask"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Ask%20for%20Volusia%20County&amp;body=I%27d%20like%20a%20seat%20in%20Volusia%20County.%0A%0AMy%20agency%3A%0A" aria-label="Ask for Volusia County">Ask for this county</a></td></tr>
+    </tbody></table></div>
+    <p class="addr">If the button doesn&#x27;t open your email, write to <a href="mailto:dan@licensedigest.com">dan@licensedigest.com</a> and tell me the county.</p>
+    <p class="more">Want more than one county, a region or all of Florida? Ask me and I&#x27;ll quote it. <a href="mailto:dan@licensedigest.com?subject=More%20than%20one%20county&amp;body=The%20counties%20I%20need%3A%0A%0AMy%20agency%3A%0A">Ask me about more than one county</a></p>
+    <p class="more">More states are being added. Tell us the one you need. <a href="mailto:dan@licensedigest.com?subject=Another%20state&amp;body=The%20state%20I%20need%3A%0A%0AMy%20agency%3A%0A">Tell us which state</a></p>
+    <p class="step"><span class="k" aria-hidden="true">2</span><span>Send me a note about your county and I&#x27;ll reply with the details. Nothing is charged until you say yes.</span></p>
     <!-- /gl-coverage -->
     </div>
 
-    <p class="step"><span class="k" aria-hidden="true">2</span><span>One-time file, or a fresh one every Tuesday.</span></p>
-    <p class="picked">Your area: <b data-for="county">One county</b><b data-for="south">South Florida</b><b data-for="northeast">Northeast Florida</b><b data-for="central">Central Florida</b><b data-for="tampa_bay">Tampa Bay</b><b data-for="southwest">Southwest Florida</b><b data-for="statewide">All of Florida</b></p>
-    <div class="choices">
-      <div class="choice" id="onefile">
-        <h3>One file</h3>
-        <p class="amt" data-for="county">$297</p>
-        <p class="amt" data-for="south northeast central tampa_bay southwest">$597</p>
-        <p class="amt" data-for="statewide">$897</p>
-        <p class="bill">One payment, nothing renews.</p>
-        <p class="what">Every contractor in your area whose GL x-date on file is 60 to 150 days out, as a single spreadsheet.</p>
-        <div class="buttons">
-          <a class="btn" data-for="county" href="https://buy.stripe.com/aFaaEX4V6fOd7bObvo7Zu0J">Buy one file</a>
-          <a class="btn" data-for="south northeast central tampa_bay southwest" href="https://buy.stripe.com/aFa4gzafq7hHao01UO7Zu0K">Buy one file</a>
-          <a class="btn" data-for="statewide" href="https://buy.stripe.com/6oU5kDgDO1XndAcdDw7Zu0L">Buy one file</a>
-        </div>
-      </div>
-      <div class="choice">
-        <h3>Every Tuesday</h3>
-        <p class="amt" data-for="county">$99<small> a month,</small></p>
-        <p class="amt" data-for="south northeast central tampa_bay southwest">$199<small> a month,</small></p>
-        <p class="amt" data-for="statewide">$299<small> a month,</small></p>
-        <p class="bill" data-for="county">billed every three months ($297), or $990 a year.</p>
-        <p class="bill" data-for="south northeast central tampa_bay southwest">billed every three months ($597), or $1,990 a year.</p>
-        <p class="bill" data-for="statewide">billed every three months ($897), or $2,990 a year.</p>
-        <p class="what">The day you start, you get every contractor in your area whose GL expires 60 to 150 days out (on a yearly plan, the next 12 months). Every Tuesday after that, a fresh call list, with the new names marked and the phone numbers screened again that day.</p>
-        <div class="buttons">
-          <a class="btn" data-for="county" data-plan="fl_gl_county_quarterly" href="https://buy.stripe.com/bJe00j5Za7hHbs442W7Zu0r">Every three months</a>
-          <a class="btn2" data-for="county" data-plan="fl_gl_county_annual" href="https://buy.stripe.com/28E00jfzKcC1bs45707Zu0s">Yearly</a>
-          <a class="btn" data-for="south" data-plan="fl_gl_south_quarterly" href="https://buy.stripe.com/fZucN5gDObxX8fSdDw7Zu0t">Every three months</a>
-          <a class="btn2" data-for="south" data-plan="fl_gl_south_annual" href="https://buy.stripe.com/7sY14n1IU9pP1Ruark7Zu0u">Yearly</a>
-          <a class="btn" data-for="northeast" data-plan="fl_gl_northeast_quarterly" href="https://buy.stripe.com/cNicN50EQ0Tj0Nq42W7Zu0v">Every three months</a>
-          <a class="btn2" data-for="northeast" data-plan="fl_gl_northeast_annual" href="https://buy.stripe.com/7sYcN5drCgShao01UO7Zu0w">Yearly</a>
-          <a class="btn" data-for="central" data-plan="fl_gl_central_quarterly" href="https://buy.stripe.com/aFa6oHgDOdG567K9ng7Zu0x">Every three months</a>
-          <a class="btn2" data-for="central" data-plan="fl_gl_central_annual" href="https://buy.stripe.com/cNi4gz1IU31r67K1UO7Zu0y">Yearly</a>
-          <a class="btn" data-for="tampa_bay" data-plan="fl_gl_tampa_bay_quarterly" href="https://buy.stripe.com/cNidR9evG0Tj53Gczs7Zu0F">Every three months</a>
-          <a class="btn2" data-for="tampa_bay" data-plan="fl_gl_tampa_bay_annual" href="https://buy.stripe.com/fZu28revG59zbs4bvo7Zu0G">Yearly</a>
-          <a class="btn" data-for="southwest" data-plan="fl_gl_southwest_quarterly" href="https://buy.stripe.com/28EaEXbjudG50Nq2YS7Zu0H">Every three months</a>
-          <a class="btn2" data-for="southwest" data-plan="fl_gl_southwest_annual" href="https://buy.stripe.com/bJe8wP73eeK9eEg2YS7Zu0I">Yearly</a>
-          <a class="btn" data-for="statewide" data-plan="fl_gl_statewide_quarterly" href="https://buy.stripe.com/6oUbJ14V60Tjao05707Zu0D">Every three months</a>
-          <a class="btn2" data-for="statewide" data-plan="fl_gl_statewide_annual" href="https://buy.stripe.com/6oU4gz1IU31rao09ng7Zu0E">Yearly</a>
-        </div>
-      </div>
-    </div>
-    <p class="same">A plan costs the same for 3 months and adds a new list every Tuesday.</p>
 
     <div class="custom" id="custom">
       <div>
@@ -505,21 +422,20 @@ footer .fnav a:hover{text-decoration:underline}
       </div>
       <ul class="opts">
         <li><b>Carrier and policy number.</b> Where a county or city keeps each contractor's certificate of insurance, the file can show the insurance carrier and the policy number next to the expiration date. It's a few counties and cities so far, so ask what I have for your area.</li>
-        <li><b>GL lists your way.</b> Any county or region we cover, for the dates you pick, in one spreadsheet. One payment, and nothing renews unless we've agreed that with you first.</li>
         <li><b>Something else.</b> Different columns, a different area, a different mix. If it's in the data, I'll tell you straight whether I can build it and what it costs.</li>
       </ul>
       <div class="cta"><a class="btn2" href="mailto:dan@licensedigest.com?subject=Custom%20file&amp;body=What%20I%27m%20looking%20for%3A%0A%0AArea%3A%0ADates%3A%0AColumns%3A%0A">Tell me what you need</a><a href="/custom-files/">More on custom files</a></div>
     </div>
 
     <div class="notagency" id="notagency"><p>Not an insurance agency? We also send a weekly list of newly licensed Florida contractors, $179 a month.</p><a class="btn2" href="/new-contractor-licenses/">See the new-license list</a></div>
-    <p class="plannote">Plans renew automatically every three months, or every year on a yearly plan, until you cancel. You'll get an email a week before each renewal. A one-time file or a custom invoice never renews unless we've agreed that with you first. Cancel anytime in your billing portal. Every buy button goes to a secure Stripe checkout.</p>
+    <p class="plannote">A seat renews automatically every three months until you cancel. You'll get a reminder before each renewal, with the date to let me know by. To cancel, reply to any LicenseDigest email or write to support@licensedigest.com. Cancellation takes effect at the end of the period you've paid for and isn't pro-rated, and you keep everything you've paid for. You pay through a secure Stripe checkout link that I send you.</p>
   </section>
 
   <section class="s" aria-label="A note from Dan">
     <div class="me col">
       <img src="data:image/jpeg;base64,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" alt="Dan Kummer" width="96" height="96">
       <div>
-        <p>I'm a mechanical engineer who started out fixing industrial equipment in the field, and I like tools that just work. LicenseDigest is one of them: Florida's contractor records, cleaned up and ready for your agency every Tuesday. If a row looks wrong or you want something on it, reply to any email. It comes straight to me.</p>
+        <p>I'm a mechanical engineer who started out fixing industrial equipment in the field, and I like tools that just work. LicenseDigest is one of them: Florida's contractor records, cleaned up and ready for your agency. If a row looks wrong or you want something on it, reply to any email. It comes straight to me.</p>
         <p class="who">Dan Kummer <span>&middot; Kummer Ventures LLC</span></p>
       </div>
     </div>
@@ -537,11 +453,15 @@ footer .fnav a:hover{text-decoration:underline}
       <dt>Is it OK to email and call these contractors?</dt>
       <dd><p>How you use the list is up to you, including following the federal CAN-SPAM rules for business email and, for calls, Florida and federal telemarketing rules: calling hours, saying who you are, and no autodialed or prerecorded calls to cell phones without consent. Phone numbers are screened against Florida's Do Not Call list, not the National Do Not Call Registry, so check that before you call. We're not lawyers, so if you're unsure, ask yours.</p></dd>
       <dt>Do I need an account or a password?</dt>
-      <dd><p>No. The list comes by email every Tuesday, as a spreadsheet and a CSV.</p></dd>
+      <dd><p>No. The list comes by email, as a spreadsheet and a CSV: the full list when you start, then an updated file on the 1st of each month.</p></dd>
+      <dt>What is a seat?</dt>
+      <dd><p>A seat is one agency's reserved place on a county's list. It covers three months of GL x-dates, and each county's list is sold to no more than 3 agencies at a time.</p></dd>
+      <dt>What does a seat cost?</dt>
+      <dd><p>It depends on the size of the county. A seat is $197, $297, $397 or $497 every three months, and the county table on this page shows each county's price. If you'd like a seat, send me a note about your county and I'll reply with the details.</p></dd>
       <dt>Can't I get this from the counties myself?</dt>
-      <dd><p>Some of it. Each county keeps its own records: a few let you search them online, and others send them only on a public records request. We collect them, match each contractor to an email and a phone number from the state's licensing records or the county, screen the phones against Florida's Do Not Call list, and sort it all by area every Tuesday. If you'd rather do that yourself, you should.</p></dd>
-      <dt>How do I change my area or cancel?</dt>
-      <dd><p>Plans renew automatically at the end of each period until you cancel. A one-time file or a custom invoice doesn't renew unless we've agreed that with you first. Cancel anytime in your billing portal, or email <a href="mailto:support@licensedigest.com">support@licensedigest.com</a>. Cancellation takes effect at the end of the period you've paid for and isn't pro-rated. To change your area, reply to any LicenseDigest email or write to support@licensedigest.com, and a person confirms the new total before anything changes.</p></dd>
+      <dd><p>Some of it. Each county keeps its own records: a few let you search them online, and others send them only on a public records request. We collect them, match each contractor to an email and a phone number from the state's licensing records or the county, screen the phones against Florida's Do Not Call list, and sort it all by county, so it's ready for you to start calling.</p></dd>
+      <dt>How do I cancel, or add another county?</dt>
+      <dd><p>A seat renews automatically every three months until you cancel. You'll get a reminder before each renewal with the date to let me know by. To cancel, reply to any LicenseDigest email or write to <a href="mailto:support@licensedigest.com">support@licensedigest.com</a>. Cancellation takes effect at the end of the period you've paid for and isn't pro-rated, and you keep everything you've paid for. To add another county, reply or write the same way and I'll send you a quote.</p></dd>
     </dl>
     <ul class="reads">
       <li><a href="/contractor-x-dates/">Where do insurance agents get contractor x-dates?</a></li>
@@ -584,25 +504,6 @@ footer .fnav a:hover{text-decoration:underline}
 </div>
 <script>
 (function () {
-  // D-212: the plan buttons' Stripe Payment Links, by Stripe lookup key. This is the one place to fill them in.
-  // Home v4: every button already carries its live link in the page (so it works without JavaScript); a key here that
-  // is "#plans" (not live) leaves that button's own link as it is.
-  var PLAN_LINKS = {
-    fl_gl_county_quarterly: "https://buy.stripe.com/bJe00j5Za7hHbs442W7Zu0r",
-    fl_gl_county_annual: "https://buy.stripe.com/28E00jfzKcC1bs45707Zu0s",
-    fl_gl_south_quarterly: "https://buy.stripe.com/fZucN5gDObxX8fSdDw7Zu0t",
-    fl_gl_south_annual: "https://buy.stripe.com/7sY14n1IU9pP1Ruark7Zu0u",
-    fl_gl_northeast_quarterly: "https://buy.stripe.com/cNicN50EQ0Tj0Nq42W7Zu0v",
-    fl_gl_northeast_annual: "https://buy.stripe.com/7sYcN5drCgShao01UO7Zu0w",
-    fl_gl_central_quarterly: "https://buy.stripe.com/aFa6oHgDOdG567K9ng7Zu0x",
-    fl_gl_central_annual: "https://buy.stripe.com/cNi4gz1IU31r67K1UO7Zu0y",
-    fl_gl_tampa_bay_quarterly: "https://buy.stripe.com/cNidR9evG0Tj53Gczs7Zu0F",
-    fl_gl_tampa_bay_annual: "https://buy.stripe.com/fZu28revG59zbs4bvo7Zu0G",
-    fl_gl_southwest_quarterly: "https://buy.stripe.com/28EaEXbjudG50Nq2YS7Zu0H",
-    fl_gl_southwest_annual: "https://buy.stripe.com/bJe8wP73eeK9eEg2YS7Zu0I",
-    fl_gl_statewide_quarterly: "https://buy.stripe.com/6oUbJ14V60Tjao05707Zu0D",
-    fl_gl_statewide_annual: "https://buy.stripe.com/6oU4gz1IU31rao09ng7Zu0E"
-  };
   // Prospecting email links carry ?ref=<org key>. Forward it to every Stripe Payment Link as
   // client_reference_id so a purchase can be attributed to the organisation that was contacted.
   var m = /[?&]ref=([^&#]+)/.exec(location.search), ref = "";
@@ -613,11 +514,6 @@ footer .fnav a:hover{text-decoration:underline}
     return href + (href.indexOf('?') === -1 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(ref);
   }
   function live(u) { return typeof u === 'string' && /^https:\/\/buy\.stripe\.com\//.test(u); }
-  var btns = document.querySelectorAll('a[data-plan]');
-  for (var j = 0; j < btns.length; j++) {
-    var url = PLAN_LINKS[btns[j].getAttribute('data-plan')];
-    if (live(url)) btns[j].setAttribute('href', withRef(url));
-  }
   var links = document.querySelectorAll('a[href^="https://buy.stripe.com/"]');
   for (var k = 0; k < links.length; k++) links[k].setAttribute('href', withRef(links[k].getAttribute('href')));
   // Questions: on a narrow screen each answer opens under its question (all open without JavaScript)
